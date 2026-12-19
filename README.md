@@ -1,14 +1,15 @@
-# Hanging by a Thread - A Hangman Game for Reddit 🎮
+# Hanging by a Thread
 
-**Hanging by a Thread** is a fun and interactive Hangman game built using [Devvit Playground](https://devvit.gg/docs). It runs as a **custom post type on Reddit**, making it a unique and engaging experience for Reddit communities.
+Guess the hidden word before you make five wrong guesses. Team Lexus built this game for Hack Reddit 2025 using Devvit. Each puzzle runs inside a Reddit post.
 
-🔥 **Built at Hack Reddit 2025!** 🔥
+[See the game logic](src/main.tsx) · [Set up the project](#installation)
 
-![Screenshot](https://github.com/kkschauhan/hack_reddit_lexus/blob/main/preview/preview_1.png)
+## Demo
 
-## 🎮 Check it out on Reddit!
+![Hanging by a Thread game board with the letter keyboard](preview/preview_1.png)
 
-🔗 [Play the game on Reddit](https://www.reddit.com/r/lexusHangingbyaThread/comments/1jm1mjr/lexushangingbyathread_hello_world/?utm_source=share&utm_medium=web3x&utm_name=web3xcss&utm_term=1&utm_content=share_button)
+
+[Open the Reddit post](https://www.reddit.com/r/lexusHangingbyaThread/comments/1jm1mjr/lexushangingbyathread_hello_world/)
 
 
 ---
@@ -20,14 +21,13 @@
 - [Installation](#installation)
 - [Usage](#usage)
 - [Deployment](#deployment)
-- [Hackathon Submission](#hackathon-submission)
 - [Contributing](#contributing)
 - [License](#license)
 - [Acknowledgments](#acknowledgments)
 
 ---
 
-## 🚀 Features
+## Features
 
 - **Reddit Integration** – Runs natively as a custom post type using Devvit.
 - **Fully Responsive** – Automatically adjusts layout and font sizes for both desktop and mobile screens.
@@ -38,29 +38,28 @@
 
 ---
 
-## 🛠 Installation
+## Installation
 
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/yourusername/hanging-by-a-thread.git
-cd hanging-by-a-thread
+git clone https://github.com/kkschauhan/Hanging-By-a-Thread.git
+cd Hanging-By-a-Thread
 ```
 
 
 ### 2. Install Dependencies
 
+```bash
+npm ci
+```
+
 This project uses the **Devvit public API**. Make sure you have the **Devvit CLI** installed.  
 Follow the [Devvit installation guide](https://docs.devvit.io/) if needed.
 
-### 3. Here Is How You Can Run Locally And Innovate!
+### 3. Preview the game
 
-Use **Devvit Playground** to preview your app:
-
-```bash
-devvit start
-```
-Open the preview URL in your browser to test the Hangman game.
+The [Devvit manifest](devvit.yaml) identifies the original app as `hangbythread`. If you fork the project, register your own app name and use a test subreddit you moderate. Follow the [Devvit documentation](https://docs.devvit.io/) for the playtest command supported by your CLI version.
 
 ## Usage
 
@@ -68,9 +67,9 @@ Open the preview URL in your browser to test the Hangman game.
 - The player is presented with a **hidden word** and a **keyboard**.
 - Clicking a letter **reveals** its occurrences in the word or **counts as a wrong guess**, gradually drawing the Hangman figure.
 - When the player **correctly guesses** the word, they **win**.
-- Too many wrong guesses result in a **loss**.
+- The fifth wrong guess ends the game.
 
-## Feel free to test your own versions or drop your ideas to us! (Here is how you can deploy)
+## Deployment
 
 ### Authenticate with Devvit
 
@@ -80,11 +79,9 @@ Log in to your **Devvit** account using your **Reddit credentials**:
 devvit login
 ```
 ### Deploy to Your Subreddit
-Use the following command to deploy:
 
-```bash
-devvit deploy --subreddit <yourSubredditName>
-```
+Check the app name in `devvit.yaml`, then follow the [Devvit deployment instructions](https://docs.devvit.io/) to upload the app and install it on your test subreddit.
+
 ### Verify Deployment
 
 Visit your **subreddit** and create a new post with your **custom post type** to see your Hangman game live on Reddit!
